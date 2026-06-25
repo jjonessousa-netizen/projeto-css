@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/styles.css">
+  <title>CURSO DE PROGRAMAÇÃO WEB</title>
+  
+</head>
+<body>
+
+  
+  <header>
+    <div class="nav-container">
+      <div class="logo">JJSM<span style="color:#67e8f9;">TECH</span></div>
+      <nav>
+        <ul>
+          <li><a href="#html">HTML</a></li>
+          <li><a href="#css">CSS Avançado</a></li>
+          <li><a href="#posicionamento">Posicionamento</a></li>
+          <li><a href="#flexbox">Flexbox</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Guia Completo de HTML + CSS</h1>
+        <p>Domine os fundamentos e técnicas avançadas para criar sites modernos e responsivos.</p>
+        <button class="btn">Explorar Conteúdo</button>
+      </div>
+      <div class="hero-image">
+        <img src="assets/notebook.avif" alt="Desenvolvedor">
+      </div>
+    </div>
+  </section>
+
+  <!-- TABS -->
+  <div class="tabs">
+    <a href="#html" class="tab-link">📋 HTML5</a>
+    <a href="#css" class="tab-link">🎨 CSS Avançado</a>
+    <a href="#posicionamento" class="tab-link">📍 Posicionamento</a>
+    <a href="#flexbox" class="tab-link">🔄 Flexbox</a>
+  </div>
+
+  <!-- ABA HTML -->
+  <div id="html" class="tab-content">
+    <div class="tab-panel">
+      <h2>HTML5 - Fundamentos</h2>
+      <div class="content-grid">
+        <div class="info-card">
+          <h3>Estrutura Semântica</h3>
+          <p><code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;footer&gt;</code></p>
+        </div>
+        <div class="info-card">
+          <h3>Formulários Modernos</h3>
+          <p><code>type="email"</code>, <code>required</code>, <code>placeholder</code>, <code>&lt;picture&gt;</code></p>
+        </div>
+        <div class="info-card">
+          <h3>Multimídia</h3>
+          <p><code>&lt;video&gt;</code>, <code>&lt;audio&gt;</code>, <code>&lt;svg&gt;</code></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABA CSS -->
+  <div id="css" class="tab-content">
+    <div class="tab-panel">
+      <h2>CSS Avançado</h2>
+      <div class="content-grid">
+        <div class="info-card">
+          <h3>Variáveis CSS</h3>
+          <p><code>:root { --primary: #22d3ee; }</code></p>
+        </div>
+        <div class="info-card">
+          <h3>Pseudo-classes e Elementos</h3>
+          <p><code>:hover</code>, <code>:focus</code>, <code>::before</code>, <code>::after</code></p>
+        </div>
+        <div class="info-card">
+          <h3>Gradientes e Filtros</h3>
+          <p><code>linear-gradient()</code>, <code>filter: blur()</code>, <code>drop-shadow()</code></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABA Posicionamento -->
+  <div id="posicionamento" class="tab-content">
+    <div class="tab-panel">
+      <h2>Posicionamento em CSS</h2>
+      <div class="content-grid">
+        <div class="info-card"><h3>static</h3><p>Fluxo normal do documento</p></div>
+        <div class="info-card"><h3>relative</h3><p>Deslocamento relativo à posição original</p></div>
+        <div class="info-card"><h3>absolute</h3><p>Removido do fluxo</p></div>
+        <div class="info-card"><h3>fixed</h3><p>Fixo na tela</p></div>
+        <div class="info-card"><h3>sticky</h3><p>Alterna entre relative e fixed</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABA Flexbox -->
+  <div id="flexbox" class="tab-content">
+    <div class="tab-panel">
+      <h2>Flexbox</h2>
+      <div class="content-grid">
+        <div class="info-card">
+          <h3>Container</h3>
+          <p><code>display: flex;</code><br>
+             <code>justify-content</code>, <code>align-items</code>, <code>flex-wrap</code></p>
+        </div>
+        <div class="info-card">
+          <h3>Itens</h3>
+          <p><code>flex: 1;</code><br>
+             <code>align-self</code>, <code>order</code></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Proxima versao ARQUIVOS - Onde vou inserir os arquivos pdf das aulas -->
+  <div class="tab-content">
+    <div class="tab-panel">
+      <h2>Arquivos PDF das Aulas</h2>
+      <p>Em breve, você poderá acessar os arquivos PDF das aulas diretamente aqui.</p>
+    </div>
+  </div>
+  <!-- FOOTER -->
+  <footer style="background: #020617; color: #94a3b8; text-align: center; padding: 60px 20px 30px;">
+    <p>&copy; 2026 JJSM Tech - Todos os direitos reservados</p>
+    <p style="margin-top: 10px;">Guia HTML + CSS • Atividade com Abas Funcionais</p>
+  </footer>
+
+</body>
+</html>
